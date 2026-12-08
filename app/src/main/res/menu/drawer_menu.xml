@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:title="@string/dashboard"/>
+
+    <item
+        android:id="@+id/workspaceFragment"
+        android:title="@string/workspace"/>
+
+    <item
+        android:id="@+id/assistantFragment"
+        android:title="@string/assistant"/>
+
+    <item
+        android:id="@+id/apiPlaygroundFragment"
+        android:title="@string/api_playground"/>
+
+    <item
+        android:id="@+id/securityFragment"
+        android:title="@string/security"/>
+
+    <item
+        android:id="@+id/monitorFragment"
+        android:title="@string/monitor"/>
+
+</menu>
