@@ -8,4 +8,7 @@
     <string name="api_playground">API Playground</string>
     <string name="security">Security</string>
     <string name="monitor">Monitor</string>
+    <string name="browser">Browser</string>
+    <string name="search_engine">Search Engine</string>
+    <string name="browser_settings">Browser Settings</string>
 </resources>

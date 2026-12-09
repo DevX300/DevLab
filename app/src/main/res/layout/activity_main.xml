@@ -22,7 +22,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:minHeight="?attr/actionBarSize"
-                android:background="@color/lightBlue"
+                android:background="@color/browserWhite"
                 app:title="DevLab" />
 
             <androidx.fragment.app.FragmentContainerView
@@ -31,8 +31,8 @@
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
                 android:layout_weight="1"
-                android:padding="16dp"
                 app:defaultNavHost="true"
+                android:background="@color/browserWhite"
                 app:navGraph="@navigation/nav_graph" />
 
         </LinearLayout>

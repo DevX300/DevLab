@@ -6,6 +6,10 @@
         android:title="@string/dashboard"/>
 
     <item
+        android:id="@+id/webBrowserFragment"
+        android:title="@string/browser"/>
+
+    <item
         android:id="@+id/workspaceFragment"
         android:title="@string/workspace"/>
 
@@ -24,5 +28,6 @@
     <item
         android:id="@+id/monitorFragment"
         android:title="@string/monitor"/>
+
 
 </menu>

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ui.activity.ProxySettingActivity">
+    <!--header      Blue is #2069EA    Black #242424    and silver #707070-->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        >
+        <LinearLayout
+            android:id="@+id/linearLayoutPS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginBottom="10dp"
+            android:layout_marginHorizontal="16dp">
+
+            <ImageView
+                android:id="@+id/settingsBackButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/outline_arrow_back_24"
+                android:layout_gravity="center"
+                android:translationY="1dp"
+                android:layout_marginEnd="25dp"/>
+
+            <TextView
+                android:id="@+id/proxyPageName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Proxy"
+                android:textColor="#242424"
+                android:textSize="22sp" />
+        </LinearLayout>
+
+        <!--Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginHorizontal="16dp"
+            android:paddingBottom="24dp"
+            app:layout_constraintTop_toBottomOf="@+id/linearLayoutPS">
+
+            <!-- section: proxy server -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="15dp"
+                android:text="Proxy server"
+                android:textColor="#2069EA" />
+
+            <!--Proxy Server Switch Button -->
+            <LinearLayout
+                android:id="@+id/proxyRow"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginVertical="10dp">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="20sp"
+                        android:textColor="#242424"
+                        android:text="Use proxy server" />
+                    <TextView
+                        android:id="@+id/proxyStatusText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15sp"
+                        android:textColor="#707070"
+                        android:text="Off" />
+                </LinearLayout>
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/proxySwitch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <!-- section: server details  text-->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="15dp"
+                android:text="Server details"
+                android:textColor="#2069EA" />
+
+            <!--Type -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textColor="#707070"
+                android:text="Type" />
+            <TextView
+                android:id="@+id/proxyTypeBox"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:gravity="center_vertical"
+                android:paddingStart="14dp"
+                android:paddingEnd="10dp"
+                android:text="HTTP"
+                android:textSize="16sp"
+                android:textColor="#242424"
+                android:background="@drawable/input_bg"
+                android:drawableEnd="@drawable/outline_arrow_drop_down_24"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!--Host and port -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="16dp">
+                <!--Host -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15sp"
+                        android:textColor="#707070"
+                        android:text="Host" />
+                    <EditText
+                        android:id="@+id/proxyHost"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="6dp"
+                        android:background="@drawable/input_bg"
+                        android:hint="203.0.113.10"
+                        android:inputType="textUri"
+                        android:importantForAutofill="no"
+                        android:maxLines="1"
+                        android:paddingHorizontal="14dp"
+                        android:textSize="16sp"
+                        android:textColor="#242424"
+                        android:textColorHint="#707070" />
+                </LinearLayout>
+                <!--Port -->
+                <LinearLayout
+                    android:layout_width="110dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:textSize="15sp"
+                        android:textColor="#707070"
+                        android:text="Port" />
+                    <EditText
+                        android:id="@+id/proxyPort"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="6dp"
+                        android:background="@drawable/input_bg"
+                        android:hint="8080"
+                        android:inputType="number"
+                        android:importantForAutofill="no"
+                        android:maxLines="1"
+                        android:paddingHorizontal="14dp"
+                        android:textSize="16sp"
+                        android:textColor="#242424"
+                        android:textColorHint="#707070" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- section: sign in text -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:layout_marginBottom="15dp"
+                android:text="Sign in (optional)"
+                android:textColor="#2069EA" />
+
+            <!--user name -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textSize="15sp"
+                android:textColor="#707070"
+                android:text="Username" />
+            <EditText
+                android:id="@+id/proxyUser"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/input_bg"
+                android:hint="Username"
+                android:inputType="text"
+                android:importantForAutofill="no"
+                android:maxLines="1"
+                android:paddingHorizontal="14dp"
+                android:textSize="16sp"
+                android:textColor="#242424"
+                android:textColorHint="#707070" />
+
+            <!--password -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:textSize="15sp"
+                android:textColor="#707070"
+                android:text="Password" />
+            <EditText
+                android:id="@+id/proxyPass"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/input_bg"
+                android:hint="Password"
+                android:inputType="textPassword"
+                android:importantForAutofill="no"
+                android:maxLines="1"
+                android:paddingHorizontal="14dp"
+                android:textSize="16sp"
+                android:textColor="#242424"
+                android:textColorHint="#707070" />
+
+            <!--Warning text -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:textSize="15sp"
+                android:textColor="#707070"
+                android:text="Applies to every page in this browser. Turn it off to browse directly." />
+
+            <!--Save button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/saveProxyButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="30dp"
+                android:text="Save"
+                android:textSize="16sp"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="26dp"
+                app:backgroundTint="#2069EA" />
+
+            <!--Clear Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/clearProxyButton"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:text="Clear proxy"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textColor="#2069EA" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

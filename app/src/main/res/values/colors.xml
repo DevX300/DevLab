@@ -3,4 +3,5 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="lightBlue">#3B8AE6</color>
+    <color name="browserWhite">#D7DDEF</color>
 </resources>

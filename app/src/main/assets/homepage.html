@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#D7DDEF;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+        }
+
+        .container{
+            width:100%;
+            max-width:700px;
+            text-align:center;
+        }
+
+        .logo{
+            font-size:42px;
+            font-weight:700;
+            color:#2F3A59;
+            margin-bottom:30px;
+        }
+
+        .search-box{
+            display:flex;
+            align-items:center;
+            background:#FFFFFF;
+            border-radius:50px;
+            overflow:hidden;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .search-box input{
+            flex:1;
+            border:none;
+            outline:none;
+            padding:18px 24px;
+            font-size:16px;
+            color:#2F3A59;
+        }
+
+        .search-box button{
+            border:none;
+            background:#4A5D8C;
+            color:#FFFFFF;
+            padding:18px 28px;
+            font-size:15px;
+            cursor:pointer;
+        }
+
+        .search-box button:active{
+            background:#3B4B70;
+        }
+
+        .shortcuts{
+            display:grid;
+            grid-template-columns:repeat(4,1fr);
+            gap:15px;
+            margin-top:35px;
+        }
+
+        .shortcut{
+            text-decoration:none;
+            color:#2F3A59;
+            background:#FFFFFF;
+            border-radius:16px;
+            padding:18px;
+            box-shadow:0 4px 15px rgba(0,0,0,.06);
+            transition:.2s;
+        }
+
+        .shortcut:hover{
+            transform:translateY(-3px);
+        }
+
+        .shortcut .icon{
+            font-size:30px;
+            margin-bottom:10px;
+        }
+
+        .shortcut .title{
+            font-size:14px;
+            font-weight:600;
+        }
+
+        .footer{
+            margin-top:35px;
+            color:#5D6885;
+            font-size:13px;
+        }
+
+        @media(max-width:600px){
+
+            .shortcuts{
+                grid-template-columns:repeat(2,1fr);
+            }
+
+            .logo{
+                font-size:34px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo">DevLab Browser</div>
+
+    <div class="search-box">
+        <input
+                type="text"
+                id="searchInput"
+                placeholder="Search or enter URL">
+        <button onclick="search()">Search</button>
+    </div>
+
+    <div class="shortcuts">
+
+        <a class="shortcut" href="https://www.bing.com/">
+            <div class="icon">🔎</div>
+            <div class="title">Bing</div>
+        </a>
+
+        <a class="shortcut" href="https://www.youtube.com">
+            <div class="icon">▶️</div>
+            <div class="title">YouTube</div>
+        </a>
+
+        <a class="shortcut" href="https://github.com">
+            <div class="icon">💻</div>
+            <div class="title">GitHub</div>
+        </a>
+
+        <a class="shortcut" href="https://stackoverflow.com">
+            <div class="icon">📚</div>
+            <div class="title">Stack Overflow</div>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        Welcome to DevLab Browser
+    </div>
+
+</div>
+
+<script>
+
+    function search() {
+
+        let query = document.getElementById('searchInput')
+            .value
+            .trim();
+
+        if (!query) return;
+
+        if (
+            query.startsWith('http://') ||
+            query.startsWith('https://')
+        ) {
+            location.href = query;
+            return;
+        }
+
+        if (
+            query.includes('.') &&
+            !query.includes(' ')
+        ) {
+            location.href = 'https://' + query;
+            return;
+        }
+
+        location.href =
+            'https://www.google.com/search?q=' +
+            encodeURIComponent(query);
+    }
+
+    document.getElementById('searchInput')
+    .addEventListener('keypress', function(e){
+        if(e.key === 'Enter'){
+            search();
+        }
+    });
+
+</script>
+
+</body>
+</html>

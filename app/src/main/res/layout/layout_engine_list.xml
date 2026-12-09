@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioGroup xmlns:android="http://schemas.android.com/apk/res/android"
+android:id="@+id/radioGroup"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginHorizontal="10dp"
+android:layout_marginVertical="5dp"
+android:orientation="vertical">
+    <LinearLayout
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_height="26dp"
+            android:layout_marginEnd="10dp"
+            android:layout_width="26dp"
+            android:src="@drawable/bing_icon" />
+
+        <RadioButton
+            android:gravity="start|center_vertical"
+            android:id="@+id/buttonBing"
+            android:layoutDirection="rtl"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:minHeight="0dp"
+            android:text="Bing"
+            android:textDirection="ltr"></RadioButton>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_height="26dp"
+            android:layout_marginEnd="10dp"
+            android:layout_width="26dp"
+            android:src="@drawable/duckduckgo_logo" />
+
+        <RadioButton
+            android:gravity="start|center_vertical"
+            android:id="@+id/buttonDuck"
+            android:layoutDirection="rtl"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:minHeight="0dp"
+            android:text="DuckDuckGo"
+            android:textDirection="ltr" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_height="26dp"
+            android:layout_marginEnd="10dp"
+            android:layout_width="26dp"
+            android:src="@drawable/google_icon" />
+
+        <RadioButton
+            android:gravity="start|center_vertical"
+            android:id="@+id/buttonGoogle"
+            android:layoutDirection="rtl"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:minHeight="0dp"
+            android:text="Google"
+            android:textDirection="ltr" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_height="26dp"
+            android:layout_marginEnd="10dp"
+            android:layout_width="26dp"
+            android:src="@drawable/yandex_en" />
+
+        <RadioButton
+            android:gravity="start|center_vertical"
+            android:id="@+id/buttonYandex"
+            android:layoutDirection="rtl"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:minHeight="0dp"
+            android:text="Yandex"
+            android:textDirection="ltr" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        android:layout_width="match_parent"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_height="26dp"
+            android:layout_marginEnd="10dp"
+            android:layout_width="26dp"
+            android:src="@drawable/yahoo_logo" />
+
+        <RadioButton
+            android:gravity="start|center_vertical"
+            android:id="@+id/buttonYahoo"
+            android:layoutDirection="rtl"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:minHeight="0dp"
+            android:text="Yahoo"
+            android:textDirection="ltr" />
+    </LinearLayout>
+</RadioGroup>

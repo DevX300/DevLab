@@ -53,4 +53,6 @@ dependencies {
     implementation(libs.gson)
     // OkHttp
     implementation(libs.okhttp)
+    // Browser
+    implementation(libs.webkit)
 }

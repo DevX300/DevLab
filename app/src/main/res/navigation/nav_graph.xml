@@ -35,6 +35,11 @@
         android:name="com.devlab.ui.fragment.MonitorFragment"
         android:label="fragment_monitor"
         tools:layout="@layout/fragment_monitor" />
+    <fragment
+        android:id="@+id/webBrowserFragment"
+        android:name="com.devlab.ui.fragment.WebBrowserFragment"
+        android:label="fragment_web_browser"
+        tools:layout="@layout/fragment_web_browser" />
 
 
 </navigation>
